@@ -1,20 +1,32 @@
-# Archana Vemula — Portfolio
 
-React + Vite portfolio site.
+# Archana Vemula | Full Stack Developer
 
-## Run locally
-```
+Welcome to my developer portfolio!
+
+I am a Full Stack Developer interested in building responsive web applications and backend solutions.
+
+## Technical Skills
+
+- Frontend: HTML, CSS, JavaScript, React.js
+- Backend: PHP, CodeIgniter, Python, FastAPI, NodeJS
+- Database: MySQL, PostgreSQL, MongoDB
+- Tools: Git, GitHub, VS Code, Postman
+
+## Projects
+
+More details about my development projects will be added here.
+
+## Portfolio
+
+Website: https://vemulaarchana.com
+
+GitHub: https://github.com/vemulaarchana
+
+LinkedIn: https://linkedin.com/in/archana-vemula-25a7719b/
+
+## Run Locally
+
+```bash
 npm install
 npm run dev
 ```
-
-## Deploy to GitHub Pages (repo: maddaliarchana/portfolio)
-```
-npm run build
-npm run deploy
-```
-This publishes the `dist` folder to a `gh-pages` branch. Then in your repo:
-**Settings → Pages → Source → Deploy from branch → gh-pages**
-
-Site will be live at:
-`https://maddaliarchana.github.io/portfolio/`
